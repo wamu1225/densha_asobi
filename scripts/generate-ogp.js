@@ -26,7 +26,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
   ${Array.from({length: 13}, (_, i) => `<rect x="${60 + i * 90}" y="530" width="20" height="46" rx="3" fill="white" opacity="0.12"/>`).join('\n  ')}
 
   <!-- 電車シルエット -->
-  <g transform="translate(680, 300)">
+  <g transform="translate(990, 300) scale(0.7)">
     <!-- 車体 -->
     <rect x="-220" y="-120" width="440" height="220" rx="28" fill="#2d4a6b"/>
     <rect x="-220" y="-120" width="440" height="220" rx="28" fill="none" stroke="#4a7ab5" stroke-width="3"/>
