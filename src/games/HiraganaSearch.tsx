@@ -476,8 +476,8 @@ export function HiraganaSearch() {
               aria-label={cleared[p.title] ? `${p.title}（クリアずみ）` : `${i + 1}ばんめ（みクリア）`}
               className="aspect-square rounded-md font-bold border transition-colors flex items-center justify-center text-center leading-tight px-0.5 overflow-hidden"
               style={{
-                background: cleared[p.title] ? '#06b6d4' : 'white',
-                color: cleared[p.title] ? 'white' : '#9ca3af',
+                background: cleared[p.title] ? '#0e7490' : 'white',
+                color: cleared[p.title] ? 'white' : '#4b5563',
                 borderColor: i === pIdx ? '#0891b2' : '#e5e7eb',
                 borderWidth: i === pIdx ? 2 : 1,
                 fontSize: cleared[p.title] ? 11 : 12,
